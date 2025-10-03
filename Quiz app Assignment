@@ -1,0 +1,8 @@
+# Assignment Quiz App
+
+This is a web application built with Next.js and React.  
+It features:
+- Neon futuristic design
+- Quiz functionality with timer
+- Progress bar and animations
+- Conditional rendering and state management
